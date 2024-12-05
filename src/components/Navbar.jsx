@@ -4,7 +4,7 @@ import { Link, NavLink } from "react-router-dom";
 // import auth from "../firebase/firebase.config"; // Import your Firebase config
 
 const Navbar = () => {
-   const user = true; // Check if user is logged in
+   const user = false; // Check if user is logged in
 
   const handleLogout = () => {
     // signOut(auth);

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "image": "https://b3352925.smushcdn.com/3352925/wp-content/uploads/2023/03/consulting-career-1024x535.jpg?lossy=2&strip=1&webp=1",
+    "name": "Career Counseling Sessions",
+    "category": "Online",
+    "description": "One-on-one career counseling sessions to help you identify your professional goals and make informed decisions.",
+    "price": "$50",
+    "counselor": "Dr. Emily Roberts",
+    "rating": 4.8,
+    "duration": "2024-12-05 5:00 PM - 6:00 PM"
+  },
+  {
+    "id": "2",
+    "image": "https://www.tacoma.uw.edu/sites/default/files/2022-09/Resume%20Review%20%28500%20%C3%97%20500%20px%29.png",
+    "name": "Resume Review",
+    "category": "Offline",
+    "description": "Get your resume reviewed by industry professionals and receive actionable feedback.",
+    "price": "$30",
+    "counselor": "Mr. John Smith",
+    "rating": 4.5,
+    "duration": "2024-12-07 3:00 PM - 4:00 PM"
+  },
+  {
+    "id": "3",
+    "image": "https://cdc.nust.edu.pk/wp-content/uploads/2020/11/Mock-Interview.jpg",
+    "name": "Mock Interview Sessions",
+    "category": "Group",
+    "description": "Practice your interview skills in a group setting with real-time feedback.",
+    "price": "$40",
+    "counselor": "Ms. Clara Johnson",
+    "rating": 4.7,
+    "duration": "2024-12-10 2:00 PM - 3:30 PM"
+  },
+  {
+    "id": "4",
+    "image": "https://media.licdn.com/dms/image/v2/D5612AQFaBgy-dXnl2w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1678739634202?e=1738800000&v=beta&t=sCvNF93wAaxBunRUcq4SfMhBJHa9S11ixikSkzNIcEc",
+    "name": "Skill Assessment",
+    "category": "Online",
+    "description": "Evaluate your skills and receive guidance on areas for improvement.",
+    "price": "$25",
+    "counselor": "Dr. Michael Lee",
+    "rating": 4.6,
+    "duration": "2024-12-12 1:00 PM - 2:00 PM"
+  },
+  {
+    "id": "5",
+    "image": "https://www.vpi-inc.com/wp-content/uploads/2018/09/20348_BLOG_Networking_1810.jpg",
+    "name": "Networking Workshop",
+    "category": "Group",
+    "description": "Learn effective networking strategies to build meaningful professional relationships.",
+    "price": "$35",
+    "counselor": "Mr. David Brown",
+    "rating": 4.9,
+    "duration": "2024-12-15 4:00 PM - 5:30 PM"
+  },
+  {
+    "id": "6",
+    "image": "https://c7.alamy.com/comp/2WTAGF4/personal-branding-online-course-tiny-people-create-brand-identity-and-recognition-by-customers-on-marketing-lesson-or-webinar-teacher-with-pointer-teaching-students-cartoon-vector-illustration-2WTAGF4.jpg",
+    "name": "Personal Branding Workshop",
+    "category": "Offline",
+    "description": "Enhance your personal brand and learn how to market yourself effectively.",
+    "price": "$45",
+    "counselor": "Ms. Angela Green",
+    "rating": 4.8,
+    "duration": "2024-12-20 6:00 PM - 7:30 PM"
+  },
+  {
+    "id": "7",
+    "image": "https://www.andersonlibrary.org/sites/default/files/styles/large/public/2022-05/Public%20Speaking.png",
+    "name": "Public Speaking Bootcamp",
+    "category": "Group",
+    "description": "Improve your public speaking skills with practical tips and hands-on practice.",
+    "price": "$50",
+    "counselor": "Mr. Chris Walker",
+    "rating": 4.9,
+    "duration": "2024-12-25 5:00 PM - 6:30 PM"
+  },
+  {
+    "id": "8",
+    "image": "https://umanitoba.ca/career-services/sites/career-services/files/styles/21x9_1920w/public/2021-04/career-choices-header.jpg?itok=YxJnezrK",
+    "name": "Career Workshop for Students",
+    "category": "Online",
+    "description": "Guidance for students on career planning, goal setting, and skill development.",
+    "price": "$20",
+    "counselor": "Dr. Lisa Carter",
+    "rating": 4.7,
+    "duration": "2024-12-30 11:00 AM - 12:30 PM"
+  },
+  {
+    "id": "9",
+    "image": "https://i.ytimg.com/vi/aQHtXv3nBOQ/maxresdefault.jpg",
+    "name": "Goal Setting Masterclass",
+    "category": "Offline",
+    "description": "Learn the art of setting achievable professional and personal goals.",
+    "price": "$40",
+    "counselor": "Ms. Rebecca White",
+    "rating": 4.8,
+    "duration": "2025-01-03 3:00 PM - 4:30 PM"
+  },
+  {
+    "id": "10",
+    "image": "https://umanitoba.ca/career-services/sites/career-services/files/styles/21x9_1920w/public/2021-04/career-choices-header.jpg?itok=YxJnezrK",
+    "name": "Time Management Seminar",
+    "category": "Online",
+    "description": "Master time management techniques to boost productivity and efficiency.",
+    "price": "$30",
+    "counselor": "Dr. Kevin Turner",
+    "rating": 4.6,
+    "duration": "2025-01-10 10:00 AM - 11:30 AM"
+  }
+]
