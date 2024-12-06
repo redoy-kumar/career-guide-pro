@@ -1,9 +1,18 @@
-import { createContext } from "react";
+import { createContext, useState } from "react";
 
 export const AuthContext = createContext();
-const AuthProvider = () => {
-    const [user, setUser] = useState();
-    return <AuthContext.Provider></AuthContext.Provider>
+
+const AuthProvider = ({children}) => {
+    const [user, setUser] = useState({
+        name: "Redoy Kumar",
+        email: "redoykumar.cse50@gmail.com"
+    });
+
+    const authInfo ={
+        user,
+        setUser,
+    }
+    return <AuthContext.Provider value={authInfo}>{children}</AuthContext.Provider>
 };
 
 export default AuthProvider;
