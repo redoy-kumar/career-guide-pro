@@ -1,7 +1,10 @@
 import PropTypes from "prop-types";
+import { Link } from "react-router-dom";
 
 const ServiceCart = ({ service }) => {
-    const { image, name, category, counselor, price, description } = service;
+    const { id, image, name, category, counselor, price, description } = service;
+
+
     return (
         <div className="bg-white shadow-md rounded-lg overflow-hidden transition-transform transform hover:scale-105">
             <img
@@ -17,9 +20,11 @@ const ServiceCart = ({ service }) => {
                 </p>
                 <p className="text-gray-800 text-lg font-bold">{price}</p>
                 <p className="text-gray-800 text-sm">{description}</p>
-                <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">
-                    Learn More
-                </button>
+                <Link to={`/service/${id}`}>
+                    <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">
+                        Learn More
+                    </button>
+                </Link>
             </div>
         </div>
     );
@@ -28,6 +33,7 @@ const ServiceCart = ({ service }) => {
 // Add PropType validation
 ServiceCart.propTypes = {
     service: PropTypes.shape({
+        id: PropTypes.string.isRequired,
         image: PropTypes.string.isRequired,
         name: PropTypes.string.isRequired,
         category: PropTypes.string.isRequired,

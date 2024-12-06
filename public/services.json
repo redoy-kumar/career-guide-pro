@@ -8,7 +8,18 @@
     "price": "$50",
     "counselor": "Dr. Emily Roberts",
     "rating": 4.8,
-    "duration": "2024-12-05 5:00 PM - 6:00 PM"
+    "duration": "2024-12-05 5:00 PM - 6:00 PM",
+    "more_description": "Personalized career counseling sessions designed to provide clarity and direction for your professional journey. These sessions help you identify your strengths, interests, and passions while exploring career paths that align with your goals. Through in-depth conversations, you'll uncover new opportunities, address challenges, and receive actionable advice tailored to your unique circumstances. The counselor will also assist you in creating a realistic action plan to achieve long-term success. Whether you're transitioning to a new field, aiming for a promotion, or just starting your career, these sessions equip you with the tools and confidence needed to make informed decisions. With years of experience and industry insights, the counselor ensures that you leave each session with a better understanding of how to achieve your aspirations.",
+    "requirements": [
+      "Access to a stable internet connection",
+      "Willingness to discuss career aspirations",
+      "Prepared list of questions or topics to cover"
+    ],
+    "benefits": [
+      "Receive tailored career advice",
+      "Discover new opportunities",
+      "Learn actionable steps for career advancement"
+    ]
   },
   {
     "id": "2",
@@ -19,7 +30,18 @@
     "price": "$30",
     "counselor": "Mr. John Smith",
     "rating": 4.5,
-    "duration": "2024-12-07 3:00 PM - 4:00 PM"
+    "duration": "2024-12-07 3:00 PM - 4:00 PM",
+    "more_description": "A comprehensive resume review session tailored to improve your chances in a competitive job market. Experts will analyze your resume’s format, structure, and content to ensure it highlights your key achievements and aligns with the job roles you're targeting. You'll gain insights on effectively showcasing your skills, experiences, and accomplishments, along with strategies for optimizing your resume for Applicant Tracking Systems (ATS). The session also includes tips on crafting impactful bullet points, using industry-specific keywords, and presenting a professional layout. Whether you're a recent graduate or an experienced professional, this review will help you present yourself in the best possible light to potential employers. The counselor will provide you with practical, actionable feedback to transform your resume into a powerful marketing tool.",
+    "requirements": [
+      "Bring a printed copy of your resume",
+      "List of target job roles",
+      "Open to feedback and suggestions"
+    ],
+    "benefits": [
+      "Enhance your resume for better job prospects",
+      "Learn formatting tips for a professional look",
+      "Get personalized feedback from industry experts"
+    ]
   },
   {
     "id": "3",
@@ -30,7 +52,18 @@
     "price": "$40",
     "counselor": "Ms. Clara Johnson",
     "rating": 4.7,
-    "duration": "2024-12-10 2:00 PM - 3:30 PM"
+    "duration": "2024-12-10 2:00 PM - 3:30 PM",
+    "more_description": "Mock interview sessions designed to replicate real-world job interview scenarios, providing an invaluable opportunity to practice and refine your skills. In these group sessions, you will experience various interview formats, including behavioral, technical, and situational questions. The sessions are interactive and allow participants to observe and learn from each other. You'll receive constructive feedback from both the counselor and your peers, helping you identify strengths and areas for improvement. The counselor will also share tips on body language, answering tough questions, and maintaining composure under pressure. This engaging and supportive environment helps you build confidence, develop clear and concise answers, and enhance your overall interview performance. Whether you're preparing for your first interview or seeking to polish your skills, these sessions will help you stand out in a competitive job market.",
+    "requirements": [
+      "Participation in group exercises",
+      "Knowledge of target job roles",
+      "Willingness to practice interview techniques"
+    ],
+    "benefits": [
+      "Gain confidence in handling interviews",
+      "Receive feedback from peers and experts",
+      "Identify areas of improvement in interview skills"
+    ]
   },
   {
     "id": "4",
@@ -41,7 +74,18 @@
     "price": "$25",
     "counselor": "Dr. Michael Lee",
     "rating": 4.6,
-    "duration": "2024-12-12 1:00 PM - 2:00 PM"
+    "duration": "2024-12-12 1:00 PM - 2:00 PM",
+    "more_description": "A detailed skill assessment session aimed at evaluating your core competencies and identifying potential areas for improvement. This session provides a comprehensive analysis of your current skill set, enabling you to understand your strengths and how they align with industry requirements. You'll receive actionable feedback and recommendations on how to enhance your skills for career advancement. The counselor will use a combination of standardized tests, situational exercises, and discussions to provide a holistic view of your capabilities. Additionally, you'll gain insights into trending skills in your field and how to acquire them through relevant training programs. This assessment is ideal for individuals looking to stay competitive in their industry or explore new career paths.",
+    "requirements": [
+      "Complete a pre-assessment questionnaire",
+      "Be open to constructive criticism",
+      "Access to a stable internet connection"
+    ],
+    "benefits": [
+      "Identify your core strengths",
+      "Receive tailored improvement recommendations",
+      "Plan skill development effectively"
+    ]
   },
   {
     "id": "5",
@@ -52,7 +96,18 @@
     "price": "$35",
     "counselor": "Mr. David Brown",
     "rating": 4.9,
-    "duration": "2024-12-15 4:00 PM - 5:30 PM"
+    "duration": "2024-12-15 4:00 PM - 5:30 PM",
+    "more_description": "This workshop is designed to teach professionals how to strategically build and maintain meaningful relationships in their industry. Networking is not just about collecting business cards, it's about creating genuine connections that lead to collaborations, job opportunities, and career growth. You will learn how to effectively introduce yourself, establish rapport, and engage in authentic conversations that resonate with others. The workshop will also cover both online and in-person networking strategies, including how to navigate LinkedIn and professional events. Through role-playing exercises and expert advice, you'll gain confidence in your networking abilities and leave with actionable steps to grow your professional network. Networking is a vital skill for career advancement, and this workshop equips you with the tools to leverage your connections for greater success.",
+    "requirements": [
+      "An open mind to build new connections",
+      "Willingness to engage in networking activities",
+      "Familiarity with online networking platforms"
+    ],
+    "benefits": [
+      "Gain confidence in networking",
+      "Learn strategies for long-term professional relationships",
+      "Expand your career opportunities through effective networking"
+    ]
   },
   {
     "id": "6",
@@ -63,7 +118,18 @@
     "price": "$45",
     "counselor": "Ms. Angela Green",
     "rating": 4.8,
-    "duration": "2024-12-20 6:00 PM - 7:30 PM"
+    "duration": "2024-12-20 6:00 PM - 7:30 PM",
+    "more_description": "In this dynamic workshop, you'll discover the art of personal branding, which is crucial for distinguishing yourself in a competitive job market. You'll learn how to define your unique value proposition, communicate your strengths, and create an authentic image that resonates with your target audience. The counselor will guide you in developing a cohesive brand message that reflects your professional values, experiences, and goals. This workshop covers essential topics such as digital presence, social media branding, and the importance of personal storytelling. By the end of the workshop, you'll understand how to use your personal brand to attract opportunities, build credibility, and establish yourself as a thought leader in your industry. Whether you're an entrepreneur or a corporate professional, this workshop will help you leverage your personal brand to reach new heights.",
+    "requirements": [
+      "A clear idea of your current professional identity",
+      "Openness to building an online presence",
+      "Willingness to create and update professional profiles"
+    ],
+    "benefits": [
+      "Learn how to create a strong personal brand",
+      "Increase your visibility in your industry",
+      "Attract opportunities through effective branding"
+    ]
   },
   {
     "id": "7",
@@ -74,7 +140,18 @@
     "price": "$50",
     "counselor": "Mr. Chris Walker",
     "rating": 4.9,
-    "duration": "2024-12-25 5:00 PM - 6:30 PM"
+    "duration": "2024-12-25 5:00 PM - 6:30 PM",
+    "more_description": "Public speaking is an essential skill in both personal and professional settings, and this bootcamp is designed to help you conquer any fears and speak with confidence. You will practice delivering speeches, presentations, and pitches in front of a supportive audience. The bootcamp will cover everything from body language, voice modulation, and pacing to structuring speeches that engage and inform your audience. You will also receive feedback on how to improve your delivery, tone, and clarity, ensuring that your message is impactful and memorable. The counselor will provide specific tips and tricks for overcoming stage fright and building confidence when speaking in front of any size audience. This intensive bootcamp ensures that by the end, you'll be able to step onto any stage with poise, regardless of the situation.",
+    "requirements": [
+      "Comfortable attire for practicing",
+      "Willingness to present in front of others",
+      "Open to receiving constructive feedback"
+    ],
+    "benefits": [
+      "Overcome public speaking anxiety",
+      "Master techniques for engaging an audience",
+      "Gain practical experience in speech delivery"
+    ]
   },
   {
     "id": "8",
@@ -85,7 +162,18 @@
     "price": "$20",
     "counselor": "Dr. Lisa Carter",
     "rating": 4.7,
-    "duration": "2024-12-30 11:00 AM - 12:30 PM"
+    "duration": "2024-12-30 11:00 AM - 12:30 PM",
+    "more_description": "This workshop is specially designed for students who are at the beginning of their career journey. The counselor will provide practical guidance on setting achievable career goals, identifying skills that need development, and understanding the job market landscape. You'll explore different industries, roles, and career paths, learning how to navigate early career challenges and leverage your academic experiences for success. The workshop includes hands-on exercises, such as creating professional resumes, drafting cover letters, and preparing for internships. You'll also learn about networking opportunities and how to make meaningful connections in your desired field. This session will equip you with the tools and mindset necessary to start building a successful career from day one.",
+    "requirements": [
+      "Be a student looking to develop career strategies",
+      "Willingness to engage in goal-setting activities",
+      "Preparedness to take notes and participate in discussions"
+    ],
+    "benefits": [
+      "Learn how to set career goals",
+      "Identify skills for personal and professional growth",
+      "Gain insight into job market trends and opportunities"
+    ]
   },
   {
     "id": "9",
@@ -96,17 +184,39 @@
     "price": "$40",
     "counselor": "Ms. Rebecca White",
     "rating": 4.8,
-    "duration": "2025-01-03 3:00 PM - 4:30 PM"
+    "duration": "2025-01-03 3:00 PM - 4:30 PM",
+    "more_description": "Goal setting is an essential skill that drives success in both professional and personal spheres. This masterclass will help you understand the principles of effective goal setting, from defining clear, achievable objectives to creating actionable plans. You'll learn about different goal-setting frameworks, such as SMART goals, and explore how to break large goals into manageable tasks. Through case studies, group discussions, and hands-on activities, you'll discover strategies for overcoming obstacles, staying motivated, and maintaining focus throughout the goal-setting process. The counselor will also provide guidance on how to evaluate your progress and make adjustments to stay on track. Whether you're looking to advance in your career, improve personal habits, or achieve long-term aspirations, this class will provide you with the tools needed to set and achieve meaningful goals.",
+    "requirements": [
+      "A desire to set meaningful and achievable goals",
+      "Willingness to participate in interactive exercises",
+      "A list of personal or professional goals"
+    ],
+    "benefits": [
+      "Learn how to set and achieve realistic goals",
+      "Increase your productivity and motivation",
+      "Develop strategies to overcome setbacks and stay focused"
+    ]
   },
   {
     "id": "10",
-    "image": "https://umanitoba.ca/career-services/sites/career-services/files/styles/21x9_1920w/public/2021-04/career-choices-header.jpg?itok=YxJnezrK",
+    "image": "https://tkcdn.tekedia.com/wp-content/uploads/2024/11/12053929/seminar-class-768x439.jpg",
     "name": "Time Management Seminar",
     "category": "Online",
     "description": "Master time management techniques to boost productivity and efficiency.",
     "price": "$30",
     "counselor": "Dr. Kevin Turner",
     "rating": 4.6,
-    "duration": "2025-01-10 10:00 AM - 11:30 AM"
+    "duration": "2025-01-10 10:00 AM - 11:30 AM",
+    "more_description": "Time management is crucial for achieving your goals without feeling overwhelmed. This seminar will teach you how to prioritize tasks, eliminate distractions, and make the most of your time. The counselor will introduce time management tools and techniques such as the Pomodoro Technique, Eisenhower Matrix, and time-blocking to help you stay organized and focused. You'll also learn how to overcome procrastination, plan for long-term projects, and balance professional and personal responsibilities. The seminar includes practical exercises and real-life examples to demonstrate how to apply time management principles to daily life. By the end of the session, you'll have a personalized time management strategy that can help you increase productivity and reduce stress in both your work and personal life.",
+    "requirements": [
+      "Willingness to try different time management techniques",
+      "A list of current tasks and responsibilities",
+      "Desire to become more productive"
+    ],
+    "benefits": [
+      "Learn how to manage time effectively",
+      "Increase your productivity and reduce stress",
+      "Apply proven techniques to achieve your goals"
+    ]
   }
 ]

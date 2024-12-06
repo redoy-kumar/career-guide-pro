@@ -1,21 +1,40 @@
 import { createBrowserRouter } from "react-router-dom";
-import Home from "../layouts/Home";
+import ErrorPage from "../pages/ErrorPage";
+import Home from "../components/Home";
+import Root from "../components/Root";
 import Profile from "../pages/Profile";
+import ServiceCartDetail from "../components/ServiceCartDetail";
+import Register from "../components/RegisterPage";
+import LoginPage from "../components/LoginPage";
 
 const router = createBrowserRouter([
     {
         path: "/",
-        element: <Home></Home>,
-        children:[
+        element: <Root></Root>,
+        errorElement: <ErrorPage></ErrorPage>,
+        children: [
             {
-                path: "/profile",
-                element:<Profile></Profile>
+                path: '/',
+                element: <Home></Home>,
+            },
+            {
+                path: '/profile',
+                element: <Profile></Profile>
+            },
+            {
+                path: 'service/:serviceId',
+                element: <ServiceCartDetail></ServiceCartDetail>,
+                loader: () => fetch('/services.json')
+            },
+            {
+                path: '/register',
+                element: <Register></Register>
+            },
+            {
+                path: '/login',
+                element: <LoginPage></LoginPage>
             }
         ]
-    },
-    {
-        path:"*",
-        element: <h1>Error</h1>
     }
 ])
 

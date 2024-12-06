@@ -1,10 +1,7 @@
 import { Link, NavLink } from "react-router-dom";
-// import { useAuthState } from "react-firebase-hooks/auth";
-// import { signOut } from "firebase/auth";
-// import auth from "../firebase/firebase.config"; // Import your Firebase config
 
 const Navbar = () => {
-   const user = false; // Check if user is logged in
+  const user = false; // Check if user is logged in
 
   const handleLogout = () => {
     // signOut(auth);
@@ -69,9 +66,9 @@ const Navbar = () => {
             </button>
           </div>
         ) : (
-          <Link to="/login" className="btn btn-primary">
-            Login
-          </Link>
+            <Link to="/login" className="btn btn-primary">
+              Login
+            </Link>
         )}
       </div>
     </div>
