@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import ServiceCart from "./ServiceCart";
+import Slider from "../components/Slider"
 
 const Home = () => {
     const [service, setService] = useState([]);
@@ -18,6 +19,10 @@ const Home = () => {
 
     return (
         <div className="">
+            {/* Slider Section */}
+            <section className="w-11/12 mx-auto my-4">
+                <Slider></Slider>
+            </section>
             {/* Service Section */}
             <section className="w-11/12 mx-auto my-4">
                 <h1 className="text-center text-4xl font-bold my-6">Our Services</h1>

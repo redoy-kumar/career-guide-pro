@@ -6,6 +6,8 @@ import Profile from "../pages/Profile";
 import ServiceCartDetail from "../components/ServiceCartDetail";
 import Register from "../pages/RegisterPage";
 import LoginPage from "../pages/LoginPage";
+import PrivateRouter from "./PrivateRouter";
+import About from "../pages/About";
 
 const router = createBrowserRouter([
     {
@@ -27,7 +29,9 @@ const router = createBrowserRouter([
             },
             {
                 path: 'service/:serviceId',
-                element: <ServiceCartDetail></ServiceCartDetail>,
+                element: <PrivateRouter>
+                            <ServiceCartDetail></ServiceCartDetail>
+                        </PrivateRouter>,
                 loader: () => fetch('/services.json')
             },
             {
@@ -37,6 +41,10 @@ const router = createBrowserRouter([
             {
                 path: '/login',
                 element: <LoginPage></LoginPage>
+            },
+            {
+                path: '/about',
+                element: <About></About>
             }
         ]
     }
