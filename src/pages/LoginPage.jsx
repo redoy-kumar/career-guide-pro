@@ -1,9 +1,10 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, sendPasswordResetEmail } from "firebase/auth";
-import { auth } from "../firebase/firebase.config";
+import { signInWithPopup, GoogleAuthProvider, getAuth, fetchSignInMethodsForEmail, sendPasswordResetEmail, signInWithEmailAndPassword } from "firebase/auth";
+import { app } from "../firebase/firebase.config";
 
 const LoginPage = () => {
+    const auth = getAuth(app);
     const [formData, setFormData] = useState({ email: "", password: "" });
     const [errors, setErrors] = useState({ email: "", password: "" });
     const [resetMessage, setResetMessage] = useState("");
@@ -40,9 +41,9 @@ const LoginPage = () => {
             try {
                 await signInWithEmailAndPassword(auth, formData.email, formData.password);
                 console.log("Login successful!");
-                navigate("/dashboard"); // Redirect to protected route
+                navigate("/home"); // Redirect to protected route
             } catch (error) {
-                console.error(error.message);
+                console.error("Error logging in:", error.message);
                 setErrors({ email: "", password: "Invalid email or password." });
             }
         }
@@ -50,11 +51,24 @@ const LoginPage = () => {
 
     const handleGoogleLogin = async () => {
         try {
-            await signInWithPopup(auth, provider);
-            console.log("Google login successful!");
-            navigate("/dashboard");
+            const result = await signInWithPopup(auth, provider);
+            const user = result.user;
+            const email = user.email;
+
+            const signInMethods = await fetchSignInMethodsForEmail(auth, email);
+
+
+            if (signInMethods.length === 0) {
+                console.log("New user detected. Redirecting to registration page.");
+                setErrors({ email: "", password: "You are not registered yet. Please sign up." });
+                navigate("/home");
+            } else {
+                console.log("Existing user detected. Logging in...");
+                navigate("/home");
+            }
         } catch (error) {
-            console.error(error.message);
+            console.error("Google login error:", error.message);
+            setErrors({ email: "", password: "Google login failed. Please try again." });
         }
     };
 
@@ -131,7 +145,9 @@ const LoginPage = () => {
                 </button>
             </form>
 
-            {resetMessage && <p className="text-green-500 mt-2 text-center">{resetMessage}</p>}
+            {resetMessage && (
+                <p className="text-green-500 mt-2 text-center font-semibold">{resetMessage}</p>
+            )}
 
             <div className="mt-4">
                 <button
@@ -144,12 +160,14 @@ const LoginPage = () => {
 
             <div className="mt-4 text-center">
                 <p>
-                    Don't have an account?{" "}
+                    Do not have an account?{" "}
                     <a href="/register" className="text-blue-500 font-medium">
                         Register
                     </a>
                 </p>
             </div>
+
+            {errors.password && <p className="text-red-500 text-sm text-center">{errors.password}</p>}
         </div>
     );
 };
