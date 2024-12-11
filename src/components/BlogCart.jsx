@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
+import PropTypes from "prop-types"; // Import PropTypes
 
 const BlogCart = ({ blog }) => {
-  const { id,image, title, category, content, excerpt, date, author } = blog;
+  const { id, image, title, category, excerpt, date, author } = blog;
 
   return (
     <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
@@ -25,6 +26,20 @@ const BlogCart = ({ blog }) => {
       </div>
     </div>
   );
+};
+
+
+BlogCart.propTypes = {
+  blog: PropTypes.shape({
+    id: PropTypes.string.isRequired, 
+    image: PropTypes.string.isRequired, 
+    title: PropTypes.string.isRequired, 
+    category: PropTypes.string.isRequired, 
+    content: PropTypes.string.isRequired, 
+    excerpt: PropTypes.string.isRequired, 
+    date: PropTypes.string.isRequired, 
+    author: PropTypes.string.isRequired, 
+  }).isRequired,
 };
 
 export default BlogCart;
