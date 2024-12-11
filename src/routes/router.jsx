@@ -8,6 +8,7 @@ import Register from "../pages/RegisterPage";
 import LoginPage from "../pages/LoginPage";
 import PrivateRouter from "./PrivateRouter";
 import About from "../pages/About";
+import Blog from "../pages/Blog";
 
 const router = createBrowserRouter([
     {
@@ -43,8 +44,8 @@ const router = createBrowserRouter([
                 element: <LoginPage></LoginPage>
             },
             {
-                path: '/about',
-                element: <About></About>
+                path: '/blogs',
+                element: <Blog></Blog>
             }
         ]
     }

@@ -63,6 +63,16 @@ const Navbar = () => {
               My Profile
             </NavLink>
           </li>
+          <li>
+            <NavLink
+              to="/blogs"
+              className={({ isActive }) =>
+                isActive ? "text-blue-500 font-semibold" : "text-gray-700"
+              }
+            >
+              Blogs
+            </NavLink>
+          </li>
         </ul>
       </div>
       <div className="navbar-end">

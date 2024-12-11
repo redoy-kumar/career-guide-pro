@@ -1,0 +1,63 @@
+[
+    {
+      "id": 1,
+      "name": "Dr. Sarah Johnson",
+      "specialization": "Career Counseling",
+      "experience": "10+ years",
+      "bio": "Dr. Sarah Johnson has guided thousands of individuals toward achieving their career goals with personalized strategies and expert advice.",
+      "availability": "Mon-Fri, 9 AM - 5 PM",
+      "rating": 4.8,
+      "image": "https://thumbs.dreamstime.com/b/portrait-serious-young-business-woman-wearing-white-shirt-looking-to-you-camera-isolated-background-one-single-person-neutral-178602244.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Michael Lee",
+      "specialization": "Software Development",
+      "experience": "8 years",
+      "bio": "Michael Lee specializes in software engineering, helping professionals transition into tech and advance in their careers.",
+      "availability": "Mon, Wed, Fri, 3 PM - 7 PM",
+      "rating": 4.7,
+      "image": "https://www.shutterstock.com/image-photo/head-shot-handsome-millennial-30s-600nw-1854710668.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Emily Carter",
+      "specialization": "Freelancing & Remote Work",
+      "experience": "6 years",
+      "bio": "Emily Carter is an expert in freelancing, assisting individuals in building successful remote careers and managing clients effectively.",
+      "availability": "Tue, Thu, Sat, 10 AM - 4 PM",
+      "rating": 4.9,
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/038/974/578/small_2x/ai-generated-professional-portrait-of-a-competent-woman-free-photo.jpg"
+    },
+    {
+      "id": 4,
+      "name": "James Smith",
+      "specialization": "Entrepreneurship",
+      "experience": "12 years",
+      "bio": "James Smith has founded multiple startups and mentors aspiring entrepreneurs on business strategies and scaling ventures.",
+      "availability": "Mon-Fri, 2 PM - 6 PM",
+      "rating": 4.6,
+      "image": "https://media.istockphoto.com/id/1354898581/photo/shot-of-a-young-businessman-using-a-laptop-in-a-modern-office.jpg?s=612x612&w=0&k=20&c=dDDNcvIoG-4VdO01ZlENqODBoNocT434vIFp0duuTZM="
+    },
+    {
+      "id": 5,
+      "name": "Sophia Williams",
+      "specialization": "Public Speaking & Communication",
+      "experience": "9 years",
+      "bio": "Sophia Williams coaches individuals to overcome stage fear and master public speaking for professional growth.",
+      "availability": "Wed, Fri, Sat, 1 PM - 5 PM",
+      "rating": 4.8,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNWj-KLMj-zwPoUb3yHF0uWA-CCIMO7BvMDg&s"
+    },
+    {
+      "id": 6,
+      "name": "Robert Brown",
+      "specialization": "Data Science & AI",
+      "experience": "7 years",
+      "bio": "Robert Brown helps professionals enhance their skills in data analysis, machine learning, and artificial intelligence.",
+      "availability": "Tue, Thu, Sat, 3 PM - 8 PM",
+      "rating": 4.9,
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/035/314/037/small/ai-generated-professional-man-in-suit-standing-confidently-in-office-generative-ai-free-photo.jpg"
+    }
+  ]
+  

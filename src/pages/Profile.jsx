@@ -43,8 +43,8 @@ const Profile = () => {
             position: "top-center",
           });
           setTimeout(() => {
-            navigate("/");
-          }, 2000); // Navigate to home after 2 seconds
+            navigate("/"); // Navigate to home after 2 seconds
+          }, 2000);
         })
         .catch((error) => {
           setError(error.message);
@@ -59,6 +59,17 @@ const Profile = () => {
     return (
       <div className="flex justify-center items-center h-screen">
         <button className="btn btn-square loading"></button>
+      </div>
+    );
+  }
+
+  if (!user) {
+    return (
+      <div className="max-w-lg mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg">
+        <h1 className="text-2xl font-bold text-center mb-6">Your Profile</h1>
+        <p className="text-center text-gray-600">
+          You are not logged in. Please <a href="/login" className="text-blue-600">log in</a> to view and edit your profile.
+        </p>
       </div>
     );
   }

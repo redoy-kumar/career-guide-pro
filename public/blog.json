@@ -1,0 +1,103 @@
+[
+    {
+      "id": 1,
+      "title": "Top 10 Resume Writing Tips to Land Your Dream Job",
+      "author": "Career Guide Pro Team",
+      "date": "2024-12-01",
+      "excerpt": "Learn how to craft a resume that grabs attention and showcases your skills effectively.",
+      "content": "A well-crafted resume can make all the difference in securing your dream job. This guide covers essential tips, such as tailoring your resume to the job description, using action verbs, and highlighting achievements over responsibilities.",
+      "category": "Resume Tips",
+      "image": "https://images.ctfassets.net/pdf29us7flmy/3nfnQRZNI7ByD0tkCo2fl2/c3b7b70d7527edc51dde14d078cf6d15/Resume_format.jpg?w=720&q=100&fm=avif"
+    },
+    {
+      "id": 2,
+      "title": "How to Ace Your Next Job Interview",
+      "author": "Jane Doe",
+      "date": "2024-12-05",
+      "excerpt": "Discover proven strategies to leave a lasting impression in job interviews.",
+      "content": "Preparing for an interview involves researching the company, practicing common questions, and dressing appropriately. This article dives into these strategies and more to help you shine in your next interview.",
+      "category": "Interview Preparation",
+      "image": "https://resources.workable.com/wp-content/uploads/2022/02/How-to-Ace-an-Interview.jpg"
+    },
+    {
+      "id": 3,
+      "title": "5 Emerging Skills to Stay Ahead in 2024",
+      "author": "John Smith",
+      "date": "2024-12-07",
+      "excerpt": "Stay competitive in the job market by mastering these in-demand skills.",
+      "content": "The job market is ever-changing. Skills like data analysis, AI proficiency, digital marketing, and project management are in high demand. Learn how to acquire and showcase these skills to potential employers.",
+      "category": "Skill Development",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/66534538dbb02922f914f5a9/Ensure-your-current-skills-remain-relevant-to-bring-value-wherever-you-end-up-/960x0.jpg?format=jpg&width=1440"
+    },
+    {
+      "id": 4,
+      "title": "The Ultimate Guide to Networking for Career Growth",
+      "author": "Career Guide Pro Team",
+      "date": "2024-12-10",
+      "excerpt": "Building a strong professional network can open doors to exciting opportunities.",
+      "content": "Networking is a crucial aspect of career growth. This blog explains how to leverage platforms like LinkedIn, attend events, and build genuine connections to enhance your career prospects.",
+      "category": "Networking",
+      "image": "https://mapertunity.com/wp-content/uploads/2020/02/B7_business-gathering-1.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Freelancing 101: How to Start a Successful Freelance Career",
+      "author": "Emily Carter",
+      "date": "2024-12-12",
+      "excerpt": "Thinking about freelancing? Here's everything you need to know to get started.",
+      "content": "Freelancing offers flexibility and independence, but it also comes with challenges. Learn how to find clients, set rates, and manage your workload effectively in this comprehensive guide.",
+      "category": "Freelancing",
+      "image": "https://media.licdn.com/dms/image/v2/D4D12AQGrGgzkJVDW3g/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1680609862322?e=1739404800&v=beta&t=9U5wS8lZlMs8uiZr5Keyh7rzU5kjg7wbXjdQNgDk6yU"
+    },
+    {
+      "id": 6,
+      "title": "Time Management Hacks for Busy Professionals",
+      "author": "Michael Adams",
+      "date": "2024-12-15",
+      "excerpt": "Learn how to make the most of your time with these simple yet effective time management techniques.",
+      "content": "Time is a precious resource. This blog offers actionable tips such as prioritizing tasks, avoiding distractions, and using tools like calendars and to-do lists to stay productive.",
+      "category": "Productivity",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*P2lCDIFduKW4pbuY.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Top 5 Industries with High Job Growth in 2024",
+      "author": "Career Guide Pro Team",
+      "date": "2024-12-18",
+      "excerpt": "Discover the industries that are booming in 2024 and offering exciting career opportunities.",
+      "content": "From healthcare to technology, certain industries are growing rapidly. This blog explores these sectors and provides insights on how to prepare for jobs in these fields.",
+      "category": "Career Trends",
+      "image": "https://www.whatjobs.com/news/wj-material/uploads/2024/04/dreamstime_m_110155937-635x424.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Work-Life Balance: How to Thrive in Your Career Without Burning Out",
+      "author": "Sophia Williams",
+      "date": "2024-12-20",
+      "excerpt": "Achieve balance in your life by learning how to prioritize, delegate, and set boundaries.",
+      "content": "Burnout is a common issue in modern work culture. This blog provides strategies to help you maintain your mental health, focus on what matters, and still excel in your career.",
+      "category": "Work-Life Balance",
+      "image": "https://cdn.pushfar.com/articles/415.png"
+    },
+    {
+      "id": 9,
+      "title": "The Role of Mentors in Career Development",
+      "author": "John Smith",
+      "date": "2024-12-22",
+      "excerpt": "Learn why having a mentor can accelerate your career growth and how to find one.",
+      "content": "A mentor provides guidance, shares industry knowledge, and helps you navigate challenges. This blog explains how to approach potential mentors and build meaningful relationships.",
+      "category": "Mentorship",
+      "image": "https://www.mentoringcomplete.com/wp-content/uploads/2023/04/Untitled-design-27-1-1-1110x740.png"
+    },
+    {
+      "id": 10,
+      "title": "The Importance of Soft Skills in the Workplace",
+      "author": "Emily Carter",
+      "date": "2024-12-25",
+      "excerpt": "Technical skills are important, but soft skills are what truly set you apart.",
+      "content": "Soft skills like communication, teamwork, and adaptability are essential for success in any career. This blog explores how to develop and highlight these skills to employers.",
+      "category": "Soft Skills",
+      "image": "https://s29814.pcdn.co/wp-content/uploads/2021/07/Shutterstock_1007793598.png"
+    }
+  ]
+  
