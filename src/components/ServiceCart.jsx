@@ -1,12 +1,15 @@
 import PropTypes from "prop-types";
+import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 
 const ServiceCart = ({ service }) => {
     const { id, image, name, category, counselor, price, description } = service;
 
-
     return (
-        <div className="bg-white shadow-md rounded-lg overflow-hidden transition-transform transform hover:scale-105">
+        <div className="bg-white shadow-md rounded-lg overflow-hidden transition-transform transform hover:scale-105 max-w-sm mx-auto">
+            <Helmet>
+                <title>Home</title>
+            </Helmet>
             <img
                 src={image}
                 alt={name}
@@ -19,7 +22,7 @@ const ServiceCart = ({ service }) => {
                     Counselor: <span className="font-medium">{counselor}</span>
                 </p>
                 <p className="text-gray-800 text-lg font-bold">{price}</p>
-                <p className="text-gray-800 text-sm">{description}</p>
+                <p className="text-gray-800 text-sm mb-4">{description}</p>
                 <Link to={`/service/${id}`}>
                     <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">
                         Learn More

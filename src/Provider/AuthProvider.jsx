@@ -8,33 +8,27 @@ const auth = getAuth(app);
 
 const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null);
-    const [isLoading, setIsLoading] = useState(true);
+    const [loading, setLoading] = useState(true);
 
     const createNewUser = (email, password) => {
+        setLoading(true);
         return createUserWithEmailAndPassword(auth, email, password);
     }
 
     useEffect(() => {
         const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
             setUser(currentUser);
-            setIsLoading(false);
+            setLoading(false);
         });
 
         return () => unsubscribe();
     }, [auth]);
 
-
-    if (isLoading) {
-        return (
-            <div className="flex justify-center items-center h-screen">
-                <button className="btn btn-square loading"></button>
-            </div>
-        );
-    }
     const authInfo = {
         user,
         setUser,
-        createNewUser
+        createNewUser,
+        loading,
     }
     return <AuthContext.Provider value={authInfo}>{children}</AuthContext.Provider>
 };

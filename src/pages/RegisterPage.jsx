@@ -9,10 +9,12 @@ import {
 } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { Helmet } from "react-helmet";
+import { toast, ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const RegisterPage = () => {
   const auth = getAuth(app);
-
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -24,7 +26,6 @@ const RegisterPage = () => {
   const navigate = useNavigate();
   const provider = new GoogleAuthProvider();
 
-  // Handle input changes
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prevData) => ({
@@ -33,7 +34,6 @@ const RegisterPage = () => {
     }));
   };
 
-  // Password validation function
   const validatePassword = (password) => {
     const upperCase = /[A-Z]/.test(password);
     const lowerCase = /[a-z]/.test(password);
@@ -41,11 +41,8 @@ const RegisterPage = () => {
     return upperCase && lowerCase && minLength;
   };
 
-  // Handle form submission
   const handleSubmit = async (e) => {
     e.preventDefault();
-
-    // Validate form fields
     const newErrors = {};
     if (!formData.name) newErrors.name = "Name is required.";
     if (!formData.email) newErrors.email = "Email is required.";
@@ -57,61 +54,61 @@ const RegisterPage = () => {
     }
 
     setErrors(newErrors);
-
-    // Stop submission if there are errors
     if (Object.keys(newErrors).length > 0) return;
 
     try {
-      // Create a new user with Firebase
       const userCredential = await createUserWithEmailAndPassword(
         auth,
         formData.email,
         formData.password
       );
 
-      // Update user's profile with the name and photoURL
       await updateProfile(userCredential.user, {
         displayName: formData.name,
         photoURL: formData.photoURL || "https://i.ibb.co/MBtjqXQ/default-user.png",
       });
 
-      console.log("User registered successfully:", userCredential.user);
+      // Show success toast message
+      toast.success("Registration successful! Redirecting to home page...");
 
-      // Redirect to the home page
-      navigate("/home");
+      // Redirect after a short delay to allow the toast message to display
+      setTimeout(() => {
+        navigate("/home");
+      }, 2000);
     } catch (error) {
       console.error("Error during registration:", error.message);
-      setErrors({ general: error.message }); // Show Firebase error
+      setErrors({ general: error.message });
     }
   };
 
-  // Handle Google login
   const handleGoogleLogin = async () => {
     try {
       const result = await signInWithPopup(auth, provider);
 
-      // Update profile with user's displayName and photoURL from Google
       await updateProfile(result.user, {
         displayName: result.user.displayName,
         photoURL: result.user.photoURL || "https://i.ibb.co/MBtjqXQ/default-user.png",
       });
 
-      console.log("Google login successful!", result.user);
-
-      // Redirect to the home page
-      navigate("/home");
+      toast.success("Google login successful! Redirecting to home page...");
+      setTimeout(() => {
+        navigate("/home");
+      }, 2000);
     } catch (error) {
       console.error("Error during Google login:", error.message);
-      setErrors({ general: error.message }); // Show Firebase error
+      setErrors({ general: error.message });
     }
   };
 
   return (
-    <div className="max-w-sm mx-auto p-6 border border-gray-300 rounded-lg shadow-lg">
+    <div className="max-w-md mx-auto p-6 border border-gray-300 rounded-lg shadow-lg my-8">
+      <Helmet>
+        <title>Register</title>
+      </Helmet>
+      <ToastContainer />
       <h2 className="text-2xl font-semibold text-center mb-4">Register</h2>
       {errors.general && <p className="text-red-500 text-sm">{errors.general}</p>}
       <form onSubmit={handleSubmit}>
-        {/* Name Field */}
         <div className="mb-3">
           <label htmlFor="name" className="block text-sm font-medium text-gray-700">
             Name
@@ -128,7 +125,6 @@ const RegisterPage = () => {
           {errors.name && <p className="text-red-500 text-sm">{errors.name}</p>}
         </div>
 
-        {/* Email Field */}
         <div className="mb-3">
           <label htmlFor="email" className="block text-sm font-medium text-gray-700">
             Email
@@ -145,7 +141,6 @@ const RegisterPage = () => {
           {errors.email && <p className="text-red-500 text-sm">{errors.email}</p>}
         </div>
 
-        {/* Photo URL Field */}
         <div className="mb-3">
           <label htmlFor="photoURL" className="block text-sm font-medium text-gray-700">
             Photo URL
@@ -161,7 +156,6 @@ const RegisterPage = () => {
           />
         </div>
 
-        {/* Password Field */}
         <div className="mb-3 relative">
           <label htmlFor="password" className="block text-sm font-medium text-gray-700">
             Password

@@ -2,12 +2,13 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { sendPasswordResetEmail, getAuth } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
+import { Helmet } from "react-helmet";
 
 const ForgotPasswordPage = () => {
     const auth = getAuth(app);
     const location = useLocation();
     const emailFromLogin = location.state?.email || "";
-    
+
     const [email, setEmail] = useState(emailFromLogin);
     const [message, setMessage] = useState("");
     const [error, setError] = useState("");
@@ -35,6 +36,9 @@ const ForgotPasswordPage = () => {
 
     return (
         <div className="max-w-sm mx-auto p-6 border border-gray-300 rounded-lg shadow-lg my-32">
+            <Helmet>
+                <title>Forgot Password</title>
+            </Helmet>
             <h2 className="text-2xl font-semibold text-center mb-4">Reset Password</h2>
             <div className="mb-4">
                 <label htmlFor="email" className="block text-sm font-medium text-gray-700">

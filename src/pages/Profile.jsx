@@ -4,6 +4,8 @@ import { app } from "../firebase/firebase.config";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { useNavigate } from "react-router-dom";
+import Loading from "./Loading";
+import { Helmet } from "react-helmet";
 
 const Profile = () => {
   const auth = getAuth(app);
@@ -43,7 +45,7 @@ const Profile = () => {
             position: "top-center",
           });
           setTimeout(() => {
-            navigate("/"); // Navigate to home after 2 seconds
+            navigate("/"); 
           }, 2000);
         })
         .catch((error) => {
@@ -56,16 +58,15 @@ const Profile = () => {
   };
 
   if (isLoading) {
-    return (
-      <div className="flex justify-center items-center h-screen">
-        <button className="btn btn-square loading"></button>
-      </div>
-    );
+    return <Loading />;
   }
 
   if (!user) {
     return (
-      <div className="max-w-lg mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg">
+      <div className="max-w-lg mx-auto p-6 bg-white shadow-lg rounded-lg my-36">
+        <Helmet>
+          <title>Profile</title>
+        </Helmet>
         <h1 className="text-2xl font-bold text-center mb-6">Your Profile</h1>
         <p className="text-center text-gray-600">
           You are not logged in. Please <a href="/login" className="text-blue-600">log in</a> to view and edit your profile.
@@ -75,15 +76,15 @@ const Profile = () => {
   }
 
   return (
-    <div className="max-w-lg mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg">
+    <div className="max-w-lg mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg my-10 sm:max-w-full sm:p-4">
+      <Helmet>
+        <title>Profile</title>
+      </Helmet>
       <h1 className="text-2xl font-bold text-center mb-6">Your Profile</h1>
       {error && <p className="text-red-500 text-center mb-4">{error}</p>}
       <div className="flex justify-center mb-6">
         <img
-          src={
-            photoURL ||
-            "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y"
-          }
+          src={photoURL || "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y"}
           alt="User"
           className="w-24 h-24 rounded-full border-4 border-primary shadow-md"
         />

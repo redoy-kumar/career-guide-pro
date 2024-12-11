@@ -1,7 +1,16 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { signInWithPopup, GoogleAuthProvider, getAuth, fetchSignInMethodsForEmail, signInWithEmailAndPassword } from "firebase/auth";
+import {
+    signInWithPopup,
+    GoogleAuthProvider,
+    getAuth,
+    fetchSignInMethodsForEmail,
+    signInWithEmailAndPassword,
+} from "firebase/auth";
 import { app } from "../firebase/firebase.config";
+import { Helmet } from "react-helmet";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const LoginPage = () => {
     const auth = getAuth(app);
@@ -39,6 +48,7 @@ const LoginPage = () => {
         if (Object.keys(newErrors).length === 0) {
             try {
                 await signInWithEmailAndPassword(auth, formData.email, formData.password);
+                toast.success("Login successful!");
                 navigate("/home");
             } catch (error) {
                 setErrors({ email: "", password: "Invalid email or password." });
@@ -57,6 +67,7 @@ const LoginPage = () => {
                 setErrors({ email: "", password: "You are not registered yet. Please sign up." });
                 navigate("/home");
             } else {
+                toast.success("Google login successful!");
                 navigate("/home");
             }
         } catch (error) {
@@ -69,7 +80,10 @@ const LoginPage = () => {
     };
 
     return (
-        <div className="max-w-sm mx-auto p-6 border border-gray-300 rounded-lg shadow-lg">
+        <div className="max-w-sm mx-auto p-6 border border-gray-300 rounded-lg shadow-lg my-8 sm:w-full md:w-1/2 lg:w-1/3 xl:w-1/4">
+            <Helmet>
+                <title>Login</title>
+            </Helmet>
             <h2 className="text-2xl font-semibold text-center mb-4">Login</h2>
             <form onSubmit={handleSubmit}>
                 <div className="mb-4">
@@ -139,6 +153,8 @@ const LoginPage = () => {
                     </a>
                 </p>
             </div>
+
+            <ToastContainer />
         </div>
     );
 };
