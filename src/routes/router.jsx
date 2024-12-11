@@ -9,6 +9,7 @@ import LoginPage from "../pages/LoginPage";
 import PrivateRouter from "./PrivateRouter";
 import Blog from "../pages/Blog";
 import BlogDetails from "../components/BlogDetails";
+import ForgotPasswordPage from "../pages/ForgotPasswordPage";
 
 const router = createBrowserRouter([
     {
@@ -54,6 +55,10 @@ const router = createBrowserRouter([
                         </PrivateRouter>,
                 loader: () => fetch('/blog.json')
             },
+            {
+                path: '/forgot-password',
+                element: <ForgotPasswordPage></ForgotPasswordPage>
+            }
         ]
     }
 ])

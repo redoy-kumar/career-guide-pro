@@ -1,13 +1,12 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { signInWithPopup, GoogleAuthProvider, getAuth, fetchSignInMethodsForEmail, sendPasswordResetEmail, signInWithEmailAndPassword } from "firebase/auth";
+import { signInWithPopup, GoogleAuthProvider, getAuth, fetchSignInMethodsForEmail, signInWithEmailAndPassword } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
 
 const LoginPage = () => {
     const auth = getAuth(app);
     const [formData, setFormData] = useState({ email: "", password: "" });
     const [errors, setErrors] = useState({ email: "", password: "" });
-    const [resetMessage, setResetMessage] = useState("");
     const navigate = useNavigate();
     const provider = new GoogleAuthProvider();
 
@@ -40,10 +39,8 @@ const LoginPage = () => {
         if (Object.keys(newErrors).length === 0) {
             try {
                 await signInWithEmailAndPassword(auth, formData.email, formData.password);
-                console.log("Login successful!");
-                navigate("/home"); // Redirect to protected route
+                navigate("/home");
             } catch (error) {
-                console.error("Error logging in:", error.message);
                 setErrors({ email: "", password: "Invalid email or password." });
             }
         }
@@ -56,40 +53,19 @@ const LoginPage = () => {
             const email = user.email;
 
             const signInMethods = await fetchSignInMethodsForEmail(auth, email);
-
-
             if (signInMethods.length === 0) {
-                console.log("New user detected. Redirecting to registration page.");
                 setErrors({ email: "", password: "You are not registered yet. Please sign up." });
                 navigate("/home");
             } else {
-                console.log("Existing user detected. Logging in...");
                 navigate("/home");
             }
         } catch (error) {
-            console.error("Google login error:", error.message);
             setErrors({ email: "", password: "Google login failed. Please try again." });
         }
     };
 
-    const handleForgotPassword = async () => {
-        if (!formData.email) {
-            setErrors({ email: "Please enter your email to reset the password." });
-            return;
-        }
-
-        if (!validateEmail(formData.email)) {
-            setErrors({ email: "Please enter a valid email address." });
-            return;
-        }
-
-        try {
-            await sendPasswordResetEmail(auth, formData.email);
-            setResetMessage("Password reset email sent! Please check your inbox.");
-        } catch (error) {
-            console.error(error.message);
-            setResetMessage("Failed to send password reset email. Please try again.");
-        }
+    const handleForgotPassword = () => {
+        navigate("/forgot-password", { state: { email: formData.email } }); // Pass email to forgot password page
     };
 
     return (
@@ -130,6 +106,7 @@ const LoginPage = () => {
 
                 <div className="my-4">
                     <button
+                        type="button"
                         onClick={handleForgotPassword}
                         className="text-blue-500 underline font-medium"
                     >
@@ -144,10 +121,6 @@ const LoginPage = () => {
                     Login
                 </button>
             </form>
-
-            {resetMessage && (
-                <p className="text-green-500 mt-2 text-center font-semibold">{resetMessage}</p>
-            )}
 
             <div className="mt-4">
                 <button
@@ -166,8 +139,6 @@ const LoginPage = () => {
                     </a>
                 </p>
             </div>
-
-            {errors.password && <p className="text-red-500 text-sm text-center">{errors.password}</p>}
         </div>
     );
 };
