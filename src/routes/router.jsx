@@ -7,8 +7,8 @@ import ServiceCartDetail from "../components/ServiceCartDetail";
 import Register from "../pages/RegisterPage";
 import LoginPage from "../pages/LoginPage";
 import PrivateRouter from "./PrivateRouter";
-import About from "../pages/About";
 import Blog from "../pages/Blog";
+import BlogDetails from "../components/BlogDetails";
 
 const router = createBrowserRouter([
     {
@@ -46,7 +46,14 @@ const router = createBrowserRouter([
             {
                 path: '/blogs',
                 element: <Blog></Blog>
-            }
+            },
+            {
+                path: 'blog/:blogId',
+                element: <PrivateRouter>
+                            <BlogDetails></BlogDetails>
+                        </PrivateRouter>,
+                loader: () => fetch('/blog.json')
+            },
         ]
     }
 ])
