@@ -68,10 +68,10 @@ const RegisterPage = () => {
         photoURL: formData.photoURL || "https://i.ibb.co/MBtjqXQ/default-user.png",
       });
 
-      // Show success toast message
+    
       toast.success("Registration successful! Redirecting to home page...");
 
-      // Redirect after a short delay to allow the toast message to display
+      
       setTimeout(() => {
         navigate("/home");
       }, 2000);
