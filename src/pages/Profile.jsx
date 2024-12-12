@@ -3,7 +3,7 @@ import { getAuth, onAuthStateChanged, updateProfile } from "firebase/auth";
 import { app } from "../firebase/firebase.config";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import Loading from "./Loading";
 import { Helmet } from "react-helmet";
 
@@ -69,7 +69,7 @@ const Profile = () => {
         </Helmet>
         <h1 className="text-2xl font-bold text-center mb-6">Your Profile</h1>
         <p className="text-center text-gray-600">
-          You are not logged in. Please <a href="/login" className="text-blue-600">log in</a> to view and edit your profile.
+          You are not logged in. Please <Link to="/login" className="text-blue-600">log in</Link> to view and edit your profile.
         </p>
       </div>
     );

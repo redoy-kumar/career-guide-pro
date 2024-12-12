@@ -48,10 +48,11 @@ const LoginPage = () => {
         if (Object.keys(newErrors).length === 0) {
             try {
                 await signInWithEmailAndPassword(auth, formData.email, formData.password);
-                toast.success("Login successful!");
+                toast.success("Login successful!", { autoClose: 3000 }); // Disappears after 3 seconds
                 navigate("/home");
             } catch (error) {
                 setErrors({ email: "", password: "Invalid email or password." });
+                toast.error("Invalid email or password.", { autoClose: 3000 });
             }
         }
     };
@@ -67,11 +68,12 @@ const LoginPage = () => {
                 setErrors({ email: "", password: "You are not registered yet. Please sign up." });
                 navigate("/home");
             } else {
-                toast.success("Google login successful!");
+                toast.success("Google login successful!", { autoClose: 3000 });
                 navigate("/home");
             }
         } catch (error) {
             setErrors({ email: "", password: "Google login failed. Please try again." });
+            toast.error("Google login failed. Please try again.", { autoClose: 3000 });
         }
     };
 
@@ -154,7 +156,8 @@ const LoginPage = () => {
                 </p>
             </div>
 
-            <ToastContainer />
+            {/* Global ToastContainer with default settings */}
+            <ToastContainer autoClose={3000} hideProgressBar position="top-right" />
         </div>
     );
 };
