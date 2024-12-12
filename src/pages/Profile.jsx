@@ -76,7 +76,7 @@ const Profile = () => {
   }
 
   return (
-    <div className="max-w-lg mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg my-10 sm:max-w-full sm:p-4">
+    <div className="w-3/5 mx-auto mt-10 p-6 bg-white shadow-lg rounded-lg my-10 sm:w-2/5 sm:p-4">
       <Helmet>
         <title>Profile</title>
       </Helmet>
