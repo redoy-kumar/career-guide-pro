@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import {
     signInWithPopup,
     GoogleAuthProvider,
@@ -148,9 +148,9 @@ const LoginPage = () => {
             <div className="mt-4 text-center">
                 <p>
                     Do not have an account?{" "}
-                    <a href="/register" className="text-blue-500 font-medium">
+                    <Link to="/register" className="text-blue-500 font-medium">
                         Register
-                    </a>
+                    </Link>
                 </p>
             </div>
 

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import {
   createUserWithEmailAndPassword,
   signInWithPopup,
@@ -200,9 +200,9 @@ const RegisterPage = () => {
       <div className="mt-4 text-center">
         <p>
           Already have an account?{" "}
-          <a href="/login" className="text-blue-500 font-medium">
+          <Link to="/login" className="text-blue-500 font-medium">
             Login
-          </a>
+          </Link>
         </p>
       </div>
     </div>

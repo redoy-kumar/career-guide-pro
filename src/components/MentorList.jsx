@@ -6,10 +6,9 @@ const MentorList = () => {
     const [mentors, setMentors] = useState([]);
 
     useEffect(() => {
-        axios.get("/public/mentor.json")
-            .then(response => {
-                setMentors(response.data);
-            })
+        fetch("/mentor.json")
+            .then(response => response.json())
+            .then(data => setMentors(data))
             .catch(error => {
                 console.error("Error fetching data:", error);
             });
