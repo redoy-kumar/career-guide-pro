@@ -34,7 +34,6 @@ const Navbar = () => {
         pauseOnHover: true,
         draggable: true,
       });
-      console.log("User logged out");
       navigate("/");
     } catch (error) {
       console.error("Logout error:", error);

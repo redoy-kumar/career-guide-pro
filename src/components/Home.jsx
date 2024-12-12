@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import axios from "axios";
 import ServiceCart from "./ServiceCart";
 import Slider from "../components/Slider";
 import MentorList from "./MentorList";
@@ -10,7 +9,7 @@ import { Helmet } from "react-helmet";
 const Home = () => {
     const [service, setService] = useState([]);
     const galleryImages = [
-        "https://i0.wp.com/www.mindgroom.com/wp-content/uploads/2023/02/Online-Career-Guidance-and-Career-Counselling-in-Delhi-e1675786790399.webp?w=1024&ssl=1", 
+        "https://i0.wp.com/www.mindgroom.com/wp-content/uploads/2023/02/Online-Career-Guidance-and-Career-Counselling-in-Delhi-e1675786790399.webp?w=1024&ssl=1",
         "https://iub.ac.bd/_next/image?url=https%3A%2F%2Fiub.ac.bd%2Fmedia-backend%2Fmedia%2FCareer_Networking_Day_2023_16_9-a6ea76bf-8a8e-493a-9d87-33dafd038be4.jpg&w=1920&q=75",
         "https://i0.wp.com/www.mindgroom.com/wp-content/uploads/2023/02/Importance_of_career_counselling.webp?ssl=1",
         "https://i0.wp.com/www.mindgroom.com/wp-content/uploads/2023/02/career_counselling_session_by_dr_varun_vohra.webp?w=1128&ssl=1",
@@ -19,12 +18,10 @@ const Home = () => {
     useEffect(() => {
         // Initialize AOS
         AOS.init();
-        
-        axios.get("/public/services.json")
-            .then(response => {
-                console.log("Fetched Data:", response.data);
-                setService(response.data);
-            })
+
+        fetch("/services.json")
+            .then(response => response.json())
+            .then(data => setService(data))
             .catch(error => {
                 console.error("Error fetching data:", error);
             });

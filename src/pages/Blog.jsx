@@ -1,4 +1,3 @@
-import axios from 'axios';
 import { useEffect, useState } from 'react';
 import BlogCart from '../components/BlogCart';
 import { Helmet } from 'react-helmet';
@@ -7,11 +6,9 @@ const Blog = () => {
     const [blog, setBlog] = useState([]);
 
     useEffect(() => {
-        axios.get("/public/blog.json")
-            .then(response => {
-                console.log("Fetched Data:", response.data);
-                setBlog(response.data);
-            })
+        fetch("/blog.json")
+            .then(response => response.json())
+            .then(data => setBlog(data))
             .catch(error => {
                 console.error("Error fetching data:", error);
             });

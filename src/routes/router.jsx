@@ -11,7 +11,7 @@ import Blog from "../pages/Blog";
 import BlogDetails from "../components/BlogDetails";
 import ForgotPasswordPage from "../pages/ForgotPasswordPage";
 
-const router = createBrowserRouter([
+const Router = createBrowserRouter([
     {
         path: "/",
         element: <Root></Root>,
@@ -63,4 +63,4 @@ const router = createBrowserRouter([
     }
 ])
 
-export default router;
+export default Router;

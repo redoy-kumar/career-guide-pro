@@ -8,7 +8,6 @@ const MentorList = () => {
     useEffect(() => {
         axios.get("/public/mentor.json")
             .then(response => {
-                console.log("Fetched Data:", response.data);
                 setMentors(response.data);
             })
             .catch(error => {
